@@ -51,5 +51,5 @@ To initiate your first beacon connection:
 1. Start the C2 server.
 2. Copy the **client executable** to the **victim machine**.
 3. Run the client to establish a connection back to the C2 server.
-<img width="1912" height="1039" alt="image" src="https://github.com/user-attachments/assets/ced757ef-68af-4974-b1ca-cd8c0e81e617" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/ced757ef-68af-4974-b1ca-cd8c0e81e617" />
 
