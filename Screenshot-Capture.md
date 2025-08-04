@@ -25,50 +25,9 @@ screenshot
 
 ### **Basic Screenshot Capture**
 ```bash
-# Simple screenshot
+# simple right click on a beacon and select screenshot or just type screenshot and send the command
 screenshot
-[*] Taking screenshot...
-[+] Screenshot captured: screenshot_BEACON001_20250804_103045.png
-[+] Saved to: C:\ShadowCommand\Downloads\
-
-# Screenshot with custom path
-screenshot ./screenshots/
-[*] Taking screenshot...
-[+] Screenshot saved to custom location: ./screenshots/
-[+] Filename: screenshot_BEACON001_20250804_103045.png
 ```
+Once done the screenshot saved output file will automaticly open:whci is usually : C:\Users\<user>\Documents\C2Downloads
 
-## User Account Limitations
-
-### **SYSTEM Account Restrictions**
-```bash
-# SYSTEM account limitation:
-connect BEACON_SYSTEM
-whoami
-# Output: NT AUTHORITY\SYSTEM
-
-screenshot
-[!] FOR REAL!!! Screenshots are not available for SYSTEM accounts
-[!] Reason: No access to user desktop session
-
-# Educational note:
-# SYSTEM accounts run in Session 0 (services session)
-# Desktop screenshots require Session 1+ (user sessions)
-# This is a Windows security boundary
-```
-
-### **Supported Account Types**
-```bash
-# ✅ Standard User Accounts
-whoami: TESTVM\student
-screenshot: ✅ Works - User has desktop session
-
-# ✅ Administrator Accounts  
-whoami: TESTVM\admin
-screenshot: ✅ Works - Admin has desktop session
-
-# ❌ SYSTEM Accounts
-whoami: NT AUTHORITY\SYSTEM
-screenshot: ❌ Fails - No desktop session access
-```
-
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/a0fc8f76-76da-4d57-b0d0-8f0898775923" />
