@@ -11,7 +11,7 @@ Privilege escalation in Shadow Command C2 demonstrates techniques for elevating 
 🖥️ Computer Account    # Machine-level authentication
 ```
 
-## Privilege Escalation ### **Task Scheduler Elevation**
+## Privilege Escalation **Task Scheduler Elevation**
 
 
 
