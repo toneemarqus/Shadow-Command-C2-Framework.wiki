@@ -1,4 +1,4 @@
-Privilege escalation in Shadow Command C2 demonstrates techniques for elevating from Administrator to SYSTEM privileges on Windows systems. This educational feature helps students understand Windows privilege boundaries and elevation techniques used in real-world scenarios.
+Privilege escalation in Shadow Command C2 demonstrates techniques for elevating from Administrator to SYSTEM privileges on Windows systems. This educational feature helps to understand Windows privilege boundaries and elevation techniques used in real-world scenarios.
 
 ## Windows Privilege Levels
 
