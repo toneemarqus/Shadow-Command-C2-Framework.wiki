@@ -11,9 +11,9 @@ Privilege escalation in Shadow Command C2 demonstrates techniques for elevating 
 🖥️ Computer Account    # Machine-level authentication
 ```
 
-## Privilege Escalation Method
+## Privilege Escalation ### **Task Scheduler Elevation**
 
-### **Task Scheduler Elevation**
+
 
 #### **Basic Task Scheduler Method**
 ```bash
