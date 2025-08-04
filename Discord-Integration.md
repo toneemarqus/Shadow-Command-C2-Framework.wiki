@@ -45,10 +45,7 @@ Shadow Command C2 integrates with Discord to demonstrate alternative command and
 
 ```bash
 # Configure Discord bot in C2 framework
-discord_config <BOT_TOKEN> <CHANNEL_ID> [GUILD_ID]
 
-# Example:
-discord_config MTIzNDU2Nzg5MDEyMzQ1Njc4.GhIjKl.MnOpQrStUvWxYzAbCdEfGhIjKlMnOpQrStUv 987654321098765432 123456789012345678
 
 # Enable Discord notifications
 discord_on
