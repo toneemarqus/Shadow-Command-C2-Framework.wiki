@@ -19,7 +19,7 @@ Privilege escalation in Shadow Command C2 demonstrates techniques for elevating 
 ```bash
 # Command: getsystem
 ```
-You can also right click on any administrator level beacons and select "getsystem". Once done, if client exe file exists on the C2 directory it will dynamically use it and upload it to the victim's machine to be used for the privilege escalation process, otherwise upload prompt will show to select the client exe.
+You can also right-click on any administrator-level beacon and select "getsystem". If the client executable file is present in the C2 directory, it will be automatically used and uploaded to the victim's machine for privilege escalation. If it's not available, a prompt will appear asking you to upload the client executable manually.
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/f1d19691-1e69-40fd-815e-519f16c16c31" />
 
 
