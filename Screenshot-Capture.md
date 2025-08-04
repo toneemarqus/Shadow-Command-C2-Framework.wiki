@@ -26,7 +26,6 @@ screenshot
 ### **Basic Screenshot Capture**
 ```bash
 # Simply right click on a beacon and select screenshot or just type screenshot and send the command
-screenshot
 ```
 Once done the screenshot saved output file will automaticly open:whci is usually : C:\Users\<user>\Documents\C2Downloads
 
