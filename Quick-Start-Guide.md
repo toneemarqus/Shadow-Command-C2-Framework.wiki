@@ -32,6 +32,7 @@ Before starting your first connection (beacon), you need to build the client bin
 <img width="331" height="186" alt="image" src="https://github.com/user-attachments/assets/c79192b6-8589-42c4-b309-b56bd98328c0" />
 
 A folder will be generated containing the new client executable.
+
 <img width="309" height="320" alt="image" src="https://github.com/user-attachments/assets/556fa6a4-2fb1-4507-8823-7bf100cfc81e" />
 
 ---
