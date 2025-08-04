@@ -27,6 +27,6 @@ screenshot
 ```bash
 # Simply right click on a beacon and select screenshot or just type screenshot and send the command
 ```
-Once done the screenshot saved output file will automaticly open:whci is usually : C:\Users\<user>\Documents\C2Downloads
+Once done the screenshot saved output file will automatically open which is usually: C:\Users\<user>\Documents\C2Downloads
 
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/a0fc8f76-76da-4d57-b0d0-8f0898775923" />
+<img width="1621" height="1013" alt="image" src="https://github.com/user-attachments/assets/a23680f0-a937-480f-bcce-cfc686a03bf3" />
