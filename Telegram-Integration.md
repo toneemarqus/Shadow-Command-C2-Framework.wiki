@@ -28,6 +28,7 @@ The Telegram integration demonstrates how messaging platforms can be used for C2
    Send: /start
    
    Response will include your Chat ID: 987654321
+
 <img width="490" height="157" alt="image" src="https://github.com/user-attachments/assets/57040197-b8a8-4d1d-8d67-b8f7f4fe68bc" />
 
    ```
@@ -44,33 +45,4 @@ Open the telegram configuration file and put both token and chat ID inside it an
 Start the bot and restart you C2 and start new beacon, once connected, a notification will be sent to the telegram bot you created:
 <img width="558" height="566" alt="image" src="https://github.com/user-attachments/assets/c8f2be43-c1fd-4179-af92-fd6c1e4bdd9c" />
 
-
-
-#### **File Operations**
-```
-📁 File download completed
-
-**Beacon:** BEACON_001
-**Operation:** Download
-**File:** document.pdf
-**Size:** 2.5 MB
-**Status:** Success
-**Location:** C:\ShadowCommand\Downloads\
-```
-
-### **`telegram_config.txt`**
-```ini
-# Telegram Bot Configuration for Educational Use
-# Set enabled=true once you've entered your token and chat ID
-enabled=true
-
-# Enter your bot token from @BotFather  
-token=123456789:ABCdefGHIjklMNOpqrsTUVwxyz
-
-# Enter your chat ID (you can get this from @userinfobot)
-chatid=987654321
-
-# File format: key=value, one setting per line
-# Restart the C2 server after editing this file
-```
 
