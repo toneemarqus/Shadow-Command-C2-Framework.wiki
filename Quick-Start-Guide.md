@@ -18,7 +18,7 @@ Once you’ve **downloaded or built Shadow Command**, the `Release` folder shoul
 <img width="729" height="366" alt="image" src="https://github.com/user-attachments/assets/6801a89f-644b-4424-8cce-ea52c37a83cd" />
 
 Once started, the C2 interface will launch and be ready for client connections.
-<img width="1611" height="866" alt="image" src="https://github.com/user-attachments/assets/dd2c3587-e5c7-4b4e-8ebb-857212276a0b" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/dd2c3587-e5c7-4b4e-8ebb-857212276a0b" />
 
 ---
 
