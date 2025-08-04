@@ -23,3 +23,26 @@ Before installing **Shadow Command C2**, ensure your learning environment meets 
 
 ```bash
 dotnet --version
+```
+
+## 🚀 Installation Steps
+
+There are two ways to run **Shadow Command**:
+
+---
+
+### 1. 📁 Direct Download
+
+- Download the `.zip` file from the **Releases** section.
+- Extract the archive.
+- Run the executable directly.
+
+---
+
+### 2. 🛠️ Download and Build
+
+- Clone the repository:
+
+```bash
+git clone <repository-url>
+```
